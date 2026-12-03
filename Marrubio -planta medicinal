@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Marrubio - Planta medicinal</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f8e9;
+    color: #263b27;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #245c32, #659c3d);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #ffdf55;
+}
+
+header p {
+    font-size: 18px;
+}
+
+nav {
+    background: #e6c849;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #25432a;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px;
+}
+
+main {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    margin: 22px 0;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 7px solid #75a843;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+h2 {
+    color: #38733c;
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+h3 {
+    color: #8a741d;
+    margin: 12px 0;
+}
+
+.planta {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+.aviso {
+    background: #fff5cf;
+    border-left-color: #e1b82e;
+}
+
+footer {
+    background: #245c32;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+li {
+    margin-left: 22px;
+    margin-bottom: 7px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌿 EL MARRUBIO 🌿</h1>
+    <p>Una planta de uso medicinal tradicional</p>
+    <p><i>Marrubium vulgare</i></p>
+</header>
+
+<nav>
+    <a href="#que-es">¿Qué es?</a>
+    <a href="#beneficios">Usos</a>
+    <a href="#preparacion">Preparación</a>
+    <a href="#cuidados">Cuidados</a>
+</nav>
+
+<main>
+
+<section id="que-es">
+    <h2>¿Qué es el marrubio?</h2>
+
+    <img class="planta"
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Marrubium_vulgare.jpg"
+    alt="Planta de marrubio">
+
+    <p>
+    El marrubio es una planta herbácea de la familia
+    Lamiaceae. Su nombre científico es
+    <i>Marrubium vulgare</i>.
+    </p>
+
+    <p>
+    Tiene hojas verdes con una textura ligeramente
+    aterciopelada, flores pequeñas de color blanco y
+    un aroma característico.
+    </p>
+
+    <h3>¿Dónde crece?</h3>
+
+    <p>
+    Es originaria de Europa, la región mediterránea
+    y zonas cercanas de Asia. Actualmente también
+    crece en México, donde fue introducida y se
+    encuentra naturalizada en diferentes regiones.
+    </p>
+</section>
+
+<section id="beneficios">
+    <h2>Usos medicinales tradicionales</h2>
+
+    <p>
+    El marrubio se ha utilizado tradicionalmente
+    en la herbolaria para:
+    </p>
+
+    <ul>
+        <li>Aliviar molestias leves relacionadas con la tos y el resfriado.</li>
+        <li>Ayudar con molestias digestivas como la hinchazón.</li>
+        <li>Estimular temporalmente el apetito.</li>
+    </ul>
+
+    <p>
+    <b>Importante:</b> Estos son usos tradicionales
+    reconocidos en monografías herbales. No significa
+    que esté comprobado que cure enfermedades.
+    </p>
+</section>
+
+<section id="preparacion">
+    <h2>Preparación tradicional</h2>
+
+    <h3>Infusión o té</h3>
+
+    <p>
+    Tradicionalmente se prepara utilizando las partes
+    aéreas secas de la planta y agua caliente.
+    Se deja reposar y después se cuela.
+    </p>
+
+    <p>
+    Esta descripción es informativa, no una
+    recomendación para consumirlo. Su uso debe
+    consultarse con un profesional de la salud.
+    </p>
+
+    <h3>Pomada</h3>
+
+    <p>
+    También existen preparaciones herbales de uso
+    externo que incorporan plantas medicinales.
+    Sin embargo, no hay evidencia suficiente para
+    recomendar una pomada casera de marrubio como
+    tratamiento para problemas de la piel.
+    </p>
+</section>
+
+<section id="cuidados" class="aviso">
+    <h2>⚠️ Advertencias y cuidados</h2>
+
+    <ul>
+        <li>No debe sustituir los tratamientos médicos.</li>
+        <li>Puede provocar reacciones adversas en algunas personas.</li>
+        <li>No se recomienda durante el embarazo o la lactancia por falta de datos de seguridad.</li>
+        <li>Las personas con enfermedades o que toman medicamentos deben consultar a un profesional de salud.</li>
+        <li>No se debe consumir una planta silvestre sin identificarla correctamente.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Importancia de las plantas medicinales</h2>
+
+    <p>
+    Las plantas medicinales forman parte de los
+    conocimientos tradicionales de muchas culturas.
+    Su estudio permite conocer la biodiversidad,
+    conservar los saberes populares y desarrollar
+    investigaciones científicas sobre sus componentes.
+    </p>
+</section>
+
+<section>
+    <h2>Conclusión</h2>
+
+    <p>
+    El marrubio es una planta conocida por sus usos
+    tradicionales en la herbolaria. Aunque se encuentra
+    en México, no es una especie originaria ni endémica
+    del país. Es importante conocer sus propiedades,
+    pero también sus limitaciones y precauciones.
+    </p>
+</section>
+
+<section>
+    <h2>Fuentes de información</h2>
+    <ul>
+        <li>
+        <a href="https://powo.science.kew.org/taxon/449990-1">
+        Royal Botanic Gardens, Kew
+        </a>
+        </li>
+        <li>
+        <a href="https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-marrubium-vulgare-l-herba-first-version_en.pdf">
+        Agencia Europea de Medicamentos (EMA)
+        </a>
+        </li>
+        <li>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/27271209/">
+        PubMed: investigación sobre Marrubium vulgare
+        </a>
+        </li>
+    </ul>
+</section>
+
+</main>
+
+<footer>
+    <p>Proyecto escolar: El Marrubio 🌿</p>
+    <p>Conociendo las plantas y sus usos tradicionales</p>
+</footer>
+
+</body>
+</html>
